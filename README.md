@@ -9,10 +9,11 @@ desktop browser. One dusk at Gullmere Lake, twelve casts: pick the Reed
 Shallows, the Sunken Pier or the Deep Channel, charge your cast into the sweet
 water, read the bobber through the nibbles, strike on the bite, then work the
 fish in against its telegraphed runs without snapping the line or letting it go
-slack. Twelve species from Pebble Minnow to the Dusk Leviathan, five rarity
+slack. The moon drags the sweet water sideways every cast — read the tide or fish
+empty water. 24 species from Pebble Minnow to the Eclipse Koi, five rarity
 tiers, a creel log that counts every catch, and a tackle shop between casts —
-shrimp, glow lures, braided line, a supple rod and a lucky charm, all bought
-with the day's fish. Keys 1–3 choose a spot, hold and release SPACE (or the
+8 tackle from glow lures to a tide compass and moonstone, all bought with
+the day's fish. Keys 1–3 choose a spot, hold and release SPACE (or the
 mouse) to cast and reel, S opens the shop, M mutes, R restarts, and `?seed=N`
 makes the day reproducible.
 
